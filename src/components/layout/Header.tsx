@@ -44,7 +44,7 @@ export default function Header() {
           : "bg-white/95 backdrop-blur-md shadow-sm border-light-grey",
       )}
     >
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div className="max-w-360 mx-auto px-6 lg:px-12">
         <div className="flex justify-between items-center h-24">
           <Link to="/" className="flex items-center group">
             <img
@@ -114,7 +114,7 @@ export default function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="lg:hidden bg-white border-b border-light-grey shadow-2xl absolute w-full left-0 top-[96px] h-[calc(100vh-96px)] overflow-y-auto"
+            className="lg:hidden bg-white border-b border-light-grey shadow-2xl absolute w-full left-0 top-24 h-[calc(100vh-96px)] overflow-y-auto"
           >
             <div className="px-6 py-8 space-y-6">
               {navLinks.map((link, i) => (

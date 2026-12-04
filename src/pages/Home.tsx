@@ -92,11 +92,6 @@ const marqueeItems = [
   },
   {
     type: "image",
-    src: "/assets/brands/anthropic.svg",
-    alt: "Anthropic",
-  },
-  {
-    type: "image",
     src: "/assets/brands/spacex.svg",
     alt: "SpaceX",
   },
@@ -109,6 +104,11 @@ const marqueeItems = [
     type: "image",
     src: "/assets/brands/databricks.svg",
     alt: "Databricks",
+  },
+  {
+    type: "image",
+    src: "/assets/brands/qnu.webp",
+    alt: "QNu Labs",
   },
 ];
 

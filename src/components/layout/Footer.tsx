@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
 export default function Footer() {
   return (
     <footer className="bg-charcoal-900 text-off-white py-20 border-t border-white/10">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div className="max-w-360 mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-8 mb-20">
           <div className="md:col-span-5 pr-8">
             <Link to="/" className="mb-6 block">
